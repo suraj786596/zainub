@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZAINAB TENNIS FOOTBALL™</title>
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1449980776333299');
+  fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1449980776333299&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #000000, #001a00);
+      color: #fff;
+      text-align: center;
+    }
+    .container {
+      padding: 20px;
+    }
+    .logo {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #00ff00;
+      margin: 20px auto;
+      background: url("https://i.postimg.cc/66VXY89X/12bf942b-ad2d-4ff5-83c2-c589e0515c1f.jpg") no-repeat center;
+      background-size: cover;
+    }
+    h1 {
+      font-size: 28px;
+      color: #00ff66;
+      text-shadow: 0 0 10px #00ff00;
+    }
+    .subscribers {
+      font-size: 20px;
+      margin: 10px 0;
+    }
+    .owner-box {
+      background: rgba(0, 50, 0, 0.8);
+      border: 2px solid #00ff00;
+      border-radius: 10px;
+      padding: 10px;
+      margin: 20px auto;
+      width: 90%;
+      max-width: 400px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+    .join-btn {
+      display: inline-block;
+      padding: 14px 25px;
+      margin-top: 20px;
+      background: #00ff00;
+      color: #000;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0 0 20px #00ff00;
+      animation: pop 1.5s infinite ease-in-out;
+    }
+    @keyframes pop {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 15px #00ff00; }
+      50% { transform: scale(1.15); box-shadow: 0 0 35px #00ff66; }
+    }
+    .timer-box {
+      margin: 30px auto;
+      border: 2px solid #00ff00;
+      border-radius: 10px;
+      width: 200px;
+      padding: 15px;
+      font-size: 26px;
+      color: #00ff66;
+      text-shadow: 0 0 10px #00ff00;
+      animation: pulse 1.5s infinite ease-in-out;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 15px #00ff00; }
+      50% { transform: scale(1.08); box-shadow: 0 0 30px #00ff66; }
+    }
+    .offer {
+      font-size: 16px;
+      margin-top: 5px;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>ZAINAB TENNIS FOOTBALL™</h1>
+    <div class="subscribers">16,000 Subscribers</div>
+
+    <div class="logo"></div>
+
+    <div class="owner-box">
+      ⚽ Football 🎾 Tennis 🏏 Toss ⚾ Match 🪄 Session Analyst™✌️
+    </div>
+
+    <a href="https://t.me/+W5hvsX0LXVw1ODhl" class="join-btn">Join [ZAINAB TENNIS FOOTBALL™] Channel</a>
+
+    <div class="timer-box">
+      <span id="timer">00:30</span>
+      <div class="offer">Limited Time Offer!</div>
+    </div>
+  </div>
+
+  <script>
+    // Countdown Timer
+    let seconds = 60;
+    const timerElement = document.getElementById("timer");
+
+    function updateTimer() {
+      let m = String(Math.floor(seconds / 60)).padStart(2, '0');
+      let s = String(seconds % 60).padStart(2, '0');
+      timerElement.textContent = `${m}:${s}`;
+      if (seconds > 0) {
+        seconds--;
+      } else {
+        seconds = 60; // Reset loop
+      }
+    }
+    setInterval(updateTimer, 1000);
+    updateTimer();
+  </script>
+</body>
+</html>
